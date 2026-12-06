@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SE548392472",
+    "userId": "U1796548369273",
+    "customer": {
+      "name": "Rehan Shaikh",
+      "email": "rehanshaikh020486@gmail.com",
+      "phone": "9582306034",
+      "address": "Hanseclave sec 33",
+      "city": "Gurugram",
+      "pincode": "122001"
+    },
+    "items": [
+      {
+        "id": "ho001",
+        "name": "Ceramic Mug",
+        "price": 299,
+        "qty": 1,
+        "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=85",
+        "lineTotal": 299
+      },
+      {
+        "id": "ho002",
+        "name": "Table Clock",
+        "price": 599,
+        "qty": 1,
+        "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=900&q=85",
+        "lineTotal": 599
+      }
+    ],
+    "subtotal": 898,
+    "shipping": 49,
+    "total": 947,
+    "paymentMethod": "Demo payment — not charged",
+    "status": "Order placed",
+    "createdAt": "2026-12-06T09:13:12.472Z"
+  }
+]

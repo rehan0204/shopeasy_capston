@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ADMIN001",
+    "name": "ShopEase Admin",
+    "email": "admin@shopease.local",
+    "phone": "",
+    "salt": "7f1b2d6dffa016bdee7d5d0a0f65e49c",
+    "passwordHash": "5f6f590c840bb78a03b07e69413125d2b4fc5e0c80bf8747d0f78476cd71124bdde6603223416185fa7adbb152afe0514bde4086bf15cfc0f6e0e48bf1a34fd7",
+    "role": "admin",
+    "createdAt": "2026-12-06T08:59:09.848Z"
+  },
+  {
+    "id": "U1796548369273",
+    "name": "Rehan Shaikh",
+    "email": "rehanshaikh020486@gmail.com",
+    "phone": "9582306034",
+    "salt": "617b611724071cb165541d09011a9b34",
+    "passwordHash": "19c3675e63220bc8bd3a3bf1555c7c29a441df43a6c57c9e29c07de328ea4fcb4f0bd76b8e91d609d5be9abfce126ae11b743f29c3930633adc07a5e6889fac4",
+    "role": "customer",
+    "createdAt": "2026-12-06T09:12:49.351Z"
+  }
+]
